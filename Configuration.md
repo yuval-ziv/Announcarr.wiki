@@ -20,5 +20,5 @@ Add this compose section to your compose file
 #### Docker Run
 Add this to your docker run command:
 ```bash
-docker run ... -v /path/to/custom/appsettings.json:/app/appsettings.json
+docker run ... -v /path/to/custom/appsettings.json:/app/appsettings.json ... ghcr.io/yuval-ziv/announcarr:master
 ```
