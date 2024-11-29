@@ -1,12 +1,12 @@
 There are multiple ways to install and run Announcarr.
 
 ## Docker Compose
-1. Download the supplied [Compose File](../../blob/master/docker-compose.yml) and the [Environment Variables File](../../blob/master/defaults.env).
+1. Download the supplied [Compose File](../blob/master/docker-compose.yml) and the [Environment Variables File](../blob/master/defaults.env).
 2. Rename `defaults.env` to `.env` and configure all the different integrations, webhooks and exporters.
 3. Run the compose file.
 
 ## Docker run
-1. Download the [Environment Variables File](../../blob/master/defaults.env).
+1. Download the [Environment Variables File](../blob/master/defaults.env).
 2. Rename `defaults.env` to `.env` and configure all the different integrations, webhooks and exporters.
 3. Run the following command:
 ```bash
