@@ -1,5 +1,3 @@
-Welcome to the Announcarr wiki!
-
 Announcarr lets you get summary and forecast of your arr instances, currently supporting Radarr and Sonarr.
 I call them integrations. Each one have its own configuration.
 You can configure multiple instances of each integration, allowing you to have one notification center for all your instances.
